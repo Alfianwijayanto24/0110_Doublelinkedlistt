@@ -11,3 +11,15 @@ class Node
 
 };
 
+class DobleLinkedList
+{
+    private:
+    Node *START;
+
+    public:
+    DobleLinkedList()
+    {
+        START = NULL;
+    }
+
+};
