@@ -148,4 +148,31 @@ void traverse()
         }
 
     }
+void revtraverse()
+    {
+        if (START==NULL)
+        {
+            cout << "\nList is empty"<<endl;
+            return;
+        }
+        // Step 1a: Move to last node
+        Node *currenrNode = START;
+        int i = 0;
+        while (currenrNode->next != NULL)
+        {
+            currenrNode = currenrNode->next;
+            i++;
+        }
+        // Step 2b: Traverst backward
+        cout << "\nRecords in descending order of roll number are:\n";
+        while (currenrNode !=NULL)
+        {
+            cout << i + 1<< ". "<< currenrNode->noMhs<<" "<<endl;
+            // Step 3c: Move to previous node
+            currenrNode = currenrNode->prev;
+            i--;
+        }
+        
+    }
+
 };
