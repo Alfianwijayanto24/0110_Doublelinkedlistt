@@ -175,4 +175,38 @@ void revtraverse()
         
     }
 
+void searchData()
+    {
+        if (START == NULL)
+        {
+            cout << "\nList is empty" << endl;
+            return;
+        }
+        int rollNo;
+        cout << "\nEnter the roll number to search: ";
+        cin >> rollNo;
+
+        Node *current = START;
+
+        // Step 1a: Traverse to fide matching roll number
+        while (current != NULL && current->noMhs != rollNo)
+            current = current->next;
+
+            // Step 2b: Output result
+            if (current == NULL)
+            {
+                cout << "Record not found\n";
+
+            }
+            else
+            {
+                cout << " Record found\n";
+                cout << "Roll Number :" << current->noMhs<< endl;
+            }
+            
+
+        
+        
+    }
+
 };
