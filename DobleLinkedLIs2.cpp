@@ -87,4 +87,10 @@ void hapus()
             cout << "\nList is empty"<< endl;
             return;
         }
+            cout << "\nMasukan nim yg akan didelete";
+        int rollNo;
+        cin >> rollNo;
+
+        Node *curretn = START;
+
     }};
