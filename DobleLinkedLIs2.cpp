@@ -31,5 +31,17 @@ class DobleLinkedList
         // Step1: Allocate memory for new node
         Node *newNode = new Node();
 
+        //Setep 2: Assig value to the data fields
+        newNode->noMhs = nim;
+
+        //Setape 3: Insert at beginning if list is empaty or nim is dmallest
+         if(START == NULL || nim <= START ->noMhs)
+         {
+            if (START !=NULL && nim == START ->noMhs )
+         {
+            cout << "\nDuplicate number not allowed"<< endl;
+            return;
+         }
+        }
     }
 };
