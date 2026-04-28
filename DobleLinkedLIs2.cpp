@@ -22,7 +22,7 @@ class DobleLinkedList
         START = NULL;
     }
 
-   void addNode()
+    void addNode()
     {
         int nim;
         cout << "\nEnter the roll number of the student: ";
@@ -42,6 +42,11 @@ class DobleLinkedList
             cout << "\nDuplicate number not allowed"<< endl;
             return;
          }
-        }
-    }
-};
+         //Stepe 4: newNode.next = START
+         newNode->next = START;
+
+         //Setape 5: Setart.prev = newNode (if START exists)
+         if (START != NULL)
+         START->prev = newNode;
+
+}    }   };
